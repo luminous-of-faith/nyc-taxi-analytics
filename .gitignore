@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyoSS
+*.pyd
+.env
+.venv/
+venv/
+
+# Spark
+*.log
+spark-warehouse/
+
+# Data (never commit raw data)
+data/raw/
+data/staged/
+data/curated/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+# Project root
+$project = "nyc-taxi-project"
+
+# Create root
+New-Item -ItemType Directory -Name $project
+cd $project
+
+# Data layers
+New-Item -ItemType Directory -Path data\raw
+New-Item -ItemType Directory -Path data\staged
+New-Item -ItemType Directory -Path data\curated
+
+# Spark code
+New-Item -ItemType Directory -Path spark
+
+# SQL
+New-Item -ItemType Directory -Path sql\ddl
+New-Item -ItemType Directory -Path sql\metrics
+
+# Notebooks
+New-Item -ItemType Directory -Path notebooks
+
+# Docs
+New-Item -ItemType Directory -Path docs
+
+# Create placeholder files
+New-Item -ItemType File -Path spark\ingestion.py
+New-Item -ItemType File -Path spark\cleaning.py
+New-Item -ItemType File -Path spark\transformations.py
+
+New-Item -ItemType File -Path docs\environment_setup.md
+New-Item -ItemType File -Path docs\data_dictionary.md
+New-Item -ItemType File -Path docs\decisions.md
+
+New-Item -ItemType File -Path README.md
+
+Write-Output "Project structure created successfully."
